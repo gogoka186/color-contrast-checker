@@ -1,0 +1,12 @@
+{
+  "name": "color-contrast-checker",
+  "version": "1.0.0",
+  "description": "WCAG 2.1 color contrast ratio calculator and accessibility checker",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["color", "contrast", "wcag", "accessibility", "a11y"],
+  "author": "gogoka186",
+  "license": "CC0-1.0"
+}
