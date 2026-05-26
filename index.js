@@ -76,3 +76,4 @@ module.exports = {
   hexToRgb,
   getLuminance
 };
+// v2
