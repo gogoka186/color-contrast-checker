@@ -23,3 +23,4 @@ console.assert(all.AA.normal.pass === true, 'Should pass AA normal');
 console.log('✓ Test 4: Check all levels works');
 
 console.log('\nAll tests passed!');
+// test v2
