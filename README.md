@@ -127,3 +127,4 @@ Contributions welcome! Please open an issue or PR.
 ## License
 
 CC0 1.0 Universal - Public Domain
+<!-- docs -->
