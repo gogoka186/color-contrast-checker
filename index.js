@@ -77,3 +77,4 @@ module.exports = {
   getLuminance
 };
 // v2
+// fix
